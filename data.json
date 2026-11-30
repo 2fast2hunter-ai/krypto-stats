@@ -7812,19 +7812,19 @@
  },
  "funnel": {
   "letzter": {
-   "t": "2026-11-30 20:28:02",
-   "tokens": 36,
-   "paar": 31,
+   "t": "2026-11-30 20:38:02",
+   "tokens": 34,
+   "paar": 29,
    "vor": 0,
    "offen": 0,
    "schatten": 0
   },
   "heute": {
-   "runden": 493,
-   "tokens": 23859,
-   "paar": 20867,
+   "runden": 503,
+   "tokens": 24322,
+   "paar": 21141,
    "vor": 9,
-   "kandidaten_zeilen": 1440,
+   "kandidaten_zeilen": 1444,
    "nach_checks": 0,
    "gekauft": 0,
    "schatten": 0,
@@ -7833,11 +7833,11 @@
   "gruende": [
    [
     "Vorfilter: Liquidität # $ < #k",
-    931
+    934
    ],
    [
     "Vorfilter: Volumen #m # $ < #k",
-    423
+    424
    ],
    [
     "Vorfilter: kein Volumen-Spike (#× < #×)",
@@ -7943,8 +7943,8 @@
    "rolle": "meme-scan",
    "farbe": "#EF4444",
    "form": "tri",
-   "letzte_datei": "krypto/scanner/kandidaten.csv",
-   "zeit": "2026-11-30T20:28:03+01:00"
+   "letzte_datei": "krypto/scanner/scanner.log",
+   "zeit": "2026-11-30T20:38:02+01:00"
   },
   {
    "name": "Magnayen",
@@ -7956,81 +7956,6 @@
   }
  ],
  "aktivitaet": [
-  [
-   "2026-11-30T19:29:02",
-   "SCAN",
-   "Runde: 33 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:30:04",
-   "SCAN",
-   "Runde: 71 Tokens, 64 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T19:31:02",
-   "SCAN",
-   "Runde: 33 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:32:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:33:04",
-   "SCAN",
-   "Runde: 73 Tokens, 65 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T19:34:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:35:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:36:04",
-   "SCAN",
-   "Runde: 73 Tokens, 49 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T19:37:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:38:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:39:04",
-   "SCAN",
-   "Runde: 73 Tokens, 55 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T19:40:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:41:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T19:42:04",
-   "SCAN",
-   "Runde: 73 Tokens, 64 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T19:43:02",
-   "SCAN",
-   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
   [
    "2026-11-30T19:44:02",
    "SCAN",
@@ -8255,6 +8180,81 @@
    "2026-11-30T20:28:02",
    "SCAN",
    "Runde: 36 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T20:29:04",
+   "SCAN",
+   "Runde: 74 Tokens, 65 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T20:30:02",
+   "SCAN",
+   "Runde: 35 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T20:31:20",
+   "RISK",
+   "WARN preise: API fehlgeschlagen: https://api.dexscreener.com/tokens/v1/solana/4chan just ran to 2M, but we forget"
+  ],
+  [
+   "2026-11-30T20:31:20",
+   "SCAN",
+   "Runde: 35 Tokens, 5 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 22 s"
+  ],
+  [
+   "2026-11-30T20:32:20",
+   "RISK",
+   "WARN preise: API fehlgeschlagen: https://api.dexscreener.com/tokens/v1/solana/4chan just ran to 2M, but we forget"
+  ],
+  [
+   "2026-11-30T20:32:20",
+   "SCAN",
+   "Runde: 35 Tokens, 5 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 22 s"
+  ],
+  [
+   "2026-11-30T20:33:22",
+   "RISK",
+   "WARN preise: API fehlgeschlagen: https://api.dexscreener.com/tokens/v1/solana/4chan just ran to 2M, but we forget"
+  ],
+  [
+   "2026-11-30T20:33:23",
+   "SCAN",
+   "Runde: 73 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 24 s"
+  ],
+  [
+   "2026-11-30T20:34:20",
+   "RISK",
+   "WARN preise: API fehlgeschlagen: https://api.dexscreener.com/tokens/v1/solana/4chan just ran to 2M, but we forget"
+  ],
+  [
+   "2026-11-30T20:34:20",
+   "SCAN",
+   "Runde: 35 Tokens, 5 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 22 s"
+  ],
+  [
+   "2026-11-30T20:35:20",
+   "RISK",
+   "WARN preise: API fehlgeschlagen: https://api.dexscreener.com/tokens/v1/solana/4chan just ran to 2M, but we forget"
+  ],
+  [
+   "2026-11-30T20:35:20",
+   "SCAN",
+   "Runde: 35 Tokens, 5 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 22 s"
+  ],
+  [
+   "2026-11-30T20:36:02",
+   "SCAN",
+   "Runde: 35 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T20:37:04",
+   "SCAN",
+   "Runde: 72 Tokens, 57 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T20:38:02",
+   "SCAN",
+   "Runde: 34 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
   ]
  ],
  "trefferquote": {
@@ -8272,5 +8272,5 @@
   "ergebnis": 0.3276,
   "notiz": "Teil-TP +30 % (+32.2 %); Slippage 1.50 %; CA 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump"
  },
- "daten_neuest": "2026-11-30T20:28:03+01:00"
+ "daten_neuest": "2026-11-30T20:38:02+01:00"
 }

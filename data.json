@@ -7812,19 +7812,19 @@
  },
  "funnel": {
   "letzter": {
-   "t": "2026-11-30 19:05:42",
-   "tokens": 70,
-   "paar": 59,
+   "t": "2026-11-30 19:28:02",
+   "tokens": 33,
+   "paar": 31,
    "vor": 0,
    "offen": 0,
    "schatten": 0
   },
   "heute": {
-   "runden": 422,
-   "tokens": 20626,
-   "paar": 18037,
+   "runden": 433,
+   "tokens": 21136,
+   "paar": 18478,
    "vor": 9,
-   "kandidaten_zeilen": 1324,
+   "kandidaten_zeilen": 1355,
    "nach_checks": 0,
    "gekauft": 0,
    "schatten": 0,
@@ -7833,15 +7833,15 @@
   "gruende": [
    [
     "Vorfilter: Liquidität # $ < #k",
-    855
+    875
    ],
    [
     "Vorfilter: Volumen #m # $ < #k",
-    391
+    400
    ],
    [
     "Vorfilter: kein Volumen-Spike (#× < #×)",
-    47
+    49
    ],
    [
     "Vorfilter: Momentum #m -# % außerhalb +#+# %",
@@ -7944,7 +7944,7 @@
    "farbe": "#EF4444",
    "form": "tri",
    "letzte_datei": "krypto/scanner/kandidaten.csv",
-   "zeit": "2026-11-30T19:05:44+01:00"
+   "zeit": "2026-11-30T19:28:03+01:00"
   },
   {
    "name": "Magnayen",
@@ -7956,81 +7956,6 @@
   }
  ],
  "aktivitaet": [
-  [
-   "2026-11-30T16:37:28",
-   "SCAN",
-   "Runde: 31 Tokens, 30 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T16:38:30",
-   "SCAN",
-   "Runde: 70 Tokens, 65 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T16:48:02",
-   "RISK",
-   "supervisor: Box war 585 s eingefroren – neue Frist 180 s"
-  ],
-  [
-   "2026-11-30T16:48:37",
-   "SCAN",
-   "Runde: 66 Tokens, 53 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T16:49:34",
-   "SCAN",
-   "Runde: 31 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T16:55:04",
-   "RISK",
-   "supervisor: Box war 281 s eingefroren – neue Frist 180 s"
-  ],
-  [
-   "2026-11-30T16:55:07",
-   "SCAN",
-   "Runde: 69 Tokens, 62 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 25 s"
-  ],
-  [
-   "2026-11-30T16:55:46",
-   "SCAN",
-   "Runde: 32 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T16:56:46",
-   "SCAN",
-   "Runde: 32 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T16:57:46",
-   "SCAN",
-   "Runde: 32 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T17:07:43",
-   "RISK",
-   "supervisor: Box war 579 s eingefroren – neue Frist 180 s"
-  ],
-  [
-   "2026-11-30T17:07:53",
-   "SCAN",
-   "Runde: 71 Tokens, 64 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-11-30T17:08:51",
-   "SCAN",
-   "Runde: 32 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T17:09:51",
-   "SCAN",
-   "Runde: 32 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-11-30T17:15:39",
-   "RISK",
-   "supervisor: Box war 355 s eingefroren – neue Frist 180 s"
-  ],
   [
    "2026-11-30T17:16:12",
    "SCAN",
@@ -8255,6 +8180,81 @@
    "2026-11-30T19:05:42",
    "SCAN",
    "Runde: 70 Tokens, 59 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T19:06:39",
+   "SCAN",
+   "Runde: 31 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T19:10:28",
+   "RISK",
+   "WARN preise: Runde > 150 s abgebrochen"
+  ],
+  [
+   "2026-11-30T19:10:28",
+   "RISK",
+   "supervisor: Box war 171 s eingefroren – neue Frist 180 s"
+  ],
+  [
+   "2026-11-30T19:10:28",
+   "SCAN",
+   "Runde: 31 Tokens, 1 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 172 s"
+  ],
+  [
+   "2026-11-30T19:10:56",
+   "SCAN",
+   "Runde: 70 Tokens, 65 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T19:11:53",
+   "SCAN",
+   "Runde: 31 Tokens, 29 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T19:17:05",
+   "RISK",
+   "supervisor: Box war 277 s eingefroren – neue Frist 180 s"
+  ],
+  [
+   "2026-11-30T19:17:10",
+   "SCAN",
+   "Runde: 68 Tokens, 62 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T19:22:18",
+   "RISK",
+   "supervisor: Box war 313 s eingefroren – neue Frist 180 s"
+  ],
+  [
+   "2026-11-30T19:22:56",
+   "SCAN",
+   "Runde: 71 Tokens, 64 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T19:23:54",
+   "SCAN",
+   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T19:25:02",
+   "SCAN",
+   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T19:26:04",
+   "SCAN",
+   "Runde: 73 Tokens, 67 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-11-30T19:27:02",
+   "SCAN",
+   "Runde: 34 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-11-30T19:28:02",
+   "SCAN",
+   "Runde: 33 Tokens, 31 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
   ]
  ],
  "trefferquote": {
@@ -8272,5 +8272,5 @@
   "ergebnis": 0.3276,
   "notiz": "Teil-TP +30 % (+32.2 %); Slippage 1.50 %; CA 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump"
  },
- "daten_neuest": "2026-11-30T19:05:44+01:00"
+ "daten_neuest": "2026-11-30T19:28:03+01:00"
 }

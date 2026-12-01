@@ -7812,19 +7812,19 @@
  },
  "funnel": {
   "letzter": {
-   "t": "2026-12-02 00:10:32",
-   "tokens": 48,
-   "paar": 43,
+   "t": "2026-12-02 00:23:21",
+   "tokens": 49,
+   "paar": 41,
    "vor": 0,
    "offen": 0,
    "schatten": 0
   },
   "heute": {
-   "runden": 11,
-   "tokens": 645,
-   "paar": 564,
+   "runden": 21,
+   "tokens": 1240,
+   "paar": 1067,
    "vor": 0,
-   "kandidaten_zeilen": 10,
+   "kandidaten_zeilen": 46,
    "nach_checks": 0,
    "gekauft": 0,
    "schatten": 0,
@@ -7833,10 +7833,22 @@
   "gruende": [
    [
     "Vorfilter: Liquidität # $ < #k",
-    9
+    28
+   ],
+   [
+    "Vorfilter: Volumen #m # $ < #k",
+    12
    ],
    [
     "Vorfilter: kein Volumen-Spike (#× < #×)",
+    4
+   ],
+   [
+    "Vorfilter: Käufe/Verkäufe #m #/# < #",
+    1
+   ],
+   [
+    "Vorfilter: Momentum #m -# % außerhalb +#+# %",
     1
    ]
   ]
@@ -7931,8 +7943,8 @@
    "rolle": "meme-scan",
    "farbe": "#EF4444",
    "form": "tri",
-   "letzte_datei": "krypto/scanner/scanner.log",
-   "zeit": "2026-12-02T00:10:32+01:00"
+   "letzte_datei": "krypto/scanner/kandidaten.csv",
+   "zeit": "2026-12-02T00:23:22+01:00"
   },
   {
    "name": "Magnayen",
@@ -7944,66 +7956,6 @@
   }
  ],
  "aktivitaet": [
-  [
-   "2026-12-01T22:55:57",
-   "SCAN",
-   "Runde: 44 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-12-01T22:56:57",
-   "SCAN",
-   "Runde: 44 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-12-01T22:58:00",
-   "SCAN",
-   "Runde: 82 Tokens, 71 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-12-01T22:58:58",
-   "SCAN",
-   "Runde: 44 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 4 s"
-  ],
-  [
-   "2026-12-01T22:59:57",
-   "SCAN",
-   "Runde: 44 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-12-01T23:00:59",
-   "SCAN",
-   "Runde: 82 Tokens, 68 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
-  ],
-  [
-   "2026-12-01T23:01:57",
-   "SCAN",
-   "Runde: 44 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-12-01T23:02:57",
-   "SCAN",
-   "Runde: 44 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
-  ],
-  [
-   "2026-12-01T23:05:38",
-   "RISK",
-   "supervisor: Box war 116 s eingefroren – neue Frist 180 s"
-  ],
-  [
-   "2026-12-01T23:05:40",
-   "RISK",
-   "HTTP 429 geckoterminal (Versuch 1/3) https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1"
-  ],
-  [
-   "2026-12-01T23:05:48",
-   "SCAN",
-   "Runde: 81 Tokens, 68 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 10 s"
-  ],
-  [
-   "2026-12-01T23:19:24",
-   "RISK",
-   "supervisor: Box war 826 s eingefroren – neue Frist 180 s"
-  ],
   [
    "2026-12-01T23:20:04",
    "SCAN",
@@ -8243,6 +8195,66 @@
    "2026-12-02T00:10:32",
    "SCAN",
    "Runde: 48 Tokens, 43 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:11:32",
+   "SCAN",
+   "Runde: 47 Tokens, 42 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:12:32",
+   "SCAN",
+   "Runde: 46 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:13:34",
+   "SCAN",
+   "Runde: 85 Tokens, 72 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-12-02T00:15:12",
+   "RISK",
+   "supervisor: Box war 83 s eingefroren – neue Frist 180 s"
+  ],
+  [
+   "2026-12-02T00:15:15",
+   "SCAN",
+   "Runde: 48 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:17:39",
+   "RISK",
+   "supervisor: Box war 147 s eingefroren – neue Frist 180 s"
+  ],
+  [
+   "2026-12-02T00:18:23",
+   "SCAN",
+   "Runde: 87 Tokens, 71 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-12-02T00:19:21",
+   "SCAN",
+   "Runde: 48 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:20:21",
+   "SCAN",
+   "Runde: 48 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:21:23",
+   "SCAN",
+   "Runde: 88 Tokens, 72 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 5 s"
+  ],
+  [
+   "2026-12-02T00:22:21",
+   "SCAN",
+   "Runde: 49 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-02T00:23:21",
+   "SCAN",
+   "Runde: 49 Tokens, 41 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
   ]
  ],
  "trefferquote": {
@@ -8260,5 +8272,5 @@
   "ergebnis": 0.3276,
   "notiz": "Teil-TP +30 % (+32.2 %); Slippage 1.50 %; CA 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump"
  },
- "daten_neuest": "2026-12-02T00:10:32+01:00"
+ "daten_neuest": "2026-12-02T00:23:22+01:00"
 }

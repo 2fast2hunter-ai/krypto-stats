@@ -7943,8 +7943,8 @@
    "rolle": "meme-scan",
    "farbe": "#EF4444",
    "form": "tri",
-   "letzte_datei": "krypto/scanner/kandidaten.csv",
-   "zeit": "2026-12-01T07:44:46+01:00"
+   "letzte_datei": "krypto/scanner/scanner.log",
+   "zeit": "2026-12-01T08:12:05+01:00"
   },
   {
    "name": "Magnayen",
@@ -7956,11 +7956,6 @@
   }
  ],
  "aktivitaet": [
-  [
-   "2026-12-01T02:51:10",
-   "RISK",
-   "supervisor: Box war 1905 s eingefroren – neue Frist 180 s"
-  ],
   [
    "2026-12-01T02:51:43",
    "SCAN",
@@ -8255,6 +8250,11 @@
    "2026-12-01T07:44:45",
    "SCAN",
    "Runde: 42 Tokens, 37 mit Paar, Vorfilter ok 0, offen 0, Schatten 0, nach Checks 0, gekauft 0, KAUF_PAUSE aktiv, Dauer 3 s"
+  ],
+  [
+   "2026-12-01T08:12:05",
+   "RISK",
+   "supervisor: Box war 1643 s eingefroren – neue Frist 180 s"
   ]
  ],
  "trefferquote": {
@@ -8272,5 +8272,5 @@
   "ergebnis": 0.3276,
   "notiz": "Teil-TP +30 % (+32.2 %); Slippage 1.50 %; CA 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump"
  },
- "daten_neuest": "2026-12-01T07:44:46+01:00"
+ "daten_neuest": "2026-12-01T08:12:05+01:00"
 }
